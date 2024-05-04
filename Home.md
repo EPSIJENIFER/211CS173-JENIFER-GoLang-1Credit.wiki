@@ -1,0 +1,14 @@
+Step 1:Have to install VS code in your system
+![vs](https://github.com/EPSIJENIFER/211CS173-JENIFER-GoLang-1Credit/assets/115576011/20d0ee82-68c3-4d8a-bee7-42b7c789221d)
+Step 2:Install Golang and check the version
+![image](https://github.com/EPSIJENIFER/211CS173-JENIFER-GoLang-1Credit/assets/115576011/60bff55c-acf3-466f-9826-1767fe35a182)
+
+![image](https://github.com/EPSIJENIFER/211CS173-JENIFER-GoLang-1Credit/assets/115576011/203b4e96-8c7a-464c-8169-f8d6669efbd4)
+Step 3:Install Go extension in VS code
+![image](https://github.com/EPSIJENIFER/211CS173-JENIFER-GoLang-1Credit/assets/115576011/afc722d6-62d0-47c4-9d35-0f4491f8ef90)
+Step 4:Install Docker desktop
+![image](https://github.com/EPSIJENIFER/211CS173-JENIFER-GoLang-1Credit/assets/115576011/5e1371fe-fa33-4f87-bf85-9e4b7a77f7c9)
+Step 5:Install Postman
+![image](https://github.com/EPSIJENIFER/211CS173-JENIFER-GoLang-1Credit/assets/115576011/23950dad-ea68-4107-b8d0-69922ec84520)
+
+
