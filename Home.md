@@ -6,9 +6,51 @@ Step 2:Install Golang and check the version
 ![image](https://github.com/EPSIJENIFER/211CS173-JENIFER-GoLang-1Credit/assets/115576011/203b4e96-8c7a-464c-8169-f8d6669efbd4)
 Step 3:Install Go extension in VS code
 ![image](https://github.com/EPSIJENIFER/211CS173-JENIFER-GoLang-1Credit/assets/115576011/afc722d6-62d0-47c4-9d35-0f4491f8ef90)
-Step 4:Install Docker desktop
+Step 4:Install Docker Desktop
 ![image](https://github.com/EPSIJENIFER/211CS173-JENIFER-GoLang-1Credit/assets/115576011/5e1371fe-fa33-4f87-bf85-9e4b7a77f7c9)
 Step 5:Install Postman
 ![image](https://github.com/EPSIJENIFER/211CS173-JENIFER-GoLang-1Credit/assets/115576011/23950dad-ea68-4107-b8d0-69922ec84520)
+Step 6: Create a file main.go
+Step 7: Code for main.go
+package main
+
+import (
+	"fmt"
+	"log"
+	"net/http"
+)
+
+func main() {
+	http.HandleFunc("/hello", func(w http.ResponseWriter, r *http.Request) {
+		fmt.Fprintf(w, "Hello, World!")
+	})
+	http.HandleFunc("/name", func(w http.ResponseWriter, r *http.Request) {
+		fmt.Fprintf(w, "Jenifer K")
+	})
+	http.HandleFunc("/regnumber", func(w http.ResponseWriter, r *http.Request) {
+		fmt.Fprintf(w, "7376211CS173")
+	})
+		http.HandleFunc("/department", func(w http.ResponseWriter, r *http.Request) {
+		fmt.Fprintf(w, "CSE")
+	})
+		http.HandleFunc("/color", func(w http.ResponseWriter, r *http.Request) {
+		fmt.Fprintf(w, "Black")
+	})
+
+	fmt.Printf("Server running (port=8080), route: http://localhost:8080/helloworld\n")
+	if err := http.ListenAndServe(":8080", nil); err != nil {
+		log.Fatal(err)
+	}
+}
+
+Step 8:run the code by using the command "go run main.go"
+Step 9:view the result using localhost:8080/name
+![image](https://github.com/EPSIJENIFER/211CS173-JENIFER-GoLang-1Credit/assets/115576011/028a77fc-3aa5-4c6a-8ae7-6f5981b21e00)
+Step 10: Using Postman using the "get" command.
+![image](https://github.com/EPSIJENIFER/211CS173-JENIFER-GoLang-1Credit/assets/115576011/ef68f7e6-44d3-4c75-ab66-d275e0f05f51)
+
+
+
+
 
 
