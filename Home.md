@@ -12,6 +12,7 @@ Step 5:Install Postman
 ![image](https://github.com/EPSIJENIFER/211CS173-JENIFER-GoLang-1Credit/assets/115576011/23950dad-ea68-4107-b8d0-69922ec84520)
 Step 6: Create a file main.go
 Step 7: Code for main.go
+
 package main
 
 import (
