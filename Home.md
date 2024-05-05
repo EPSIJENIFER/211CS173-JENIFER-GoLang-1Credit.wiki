@@ -43,7 +43,37 @@ func main() {
 		log.Fatal(err)
 	}
 }
+`package main
 
+import (
+	"fmt"
+	"log"
+	"net/http"
+)
+
+func main() {
+	http.HandleFunc("/hello", func(w http.ResponseWriter, r *http.Request) {
+		fmt.Fprintf(w, "Hello, World!")
+	})
+	http.HandleFunc("/name", func(w http.ResponseWriter, r *http.Request) {
+		fmt.Fprintf(w, "Jenifer K")
+	})
+	http.HandleFunc("/regnumber", func(w http.ResponseWriter, r *http.Request) {
+		fmt.Fprintf(w, "7376211CS173")
+	})
+		http.HandleFunc("/department", func(w http.ResponseWriter, r *http.Request) {
+		fmt.Fprintf(w, "CSE")
+	})
+		http.HandleFunc("/color", func(w http.ResponseWriter, r *http.Request) {
+		fmt.Fprintf(w, "Black")
+	})
+
+	fmt.Printf("Server running (port=8080), route: http://localhost:8080/helloworld\n")
+	if err := http.ListenAndServe(":8080", nil); err != nil {
+		log.Fatal(err)
+	}
+}
+`
 Step 8:run the code by using the command "go run main.go"
 Step 9:view the result using localhost:8080/name
 ![image](https://github.com/EPSIJENIFER/211CS173-JENIFER-GoLang-1Credit/assets/115576011/028a77fc-3aa5-4c6a-8ae7-6f5981b21e00)
