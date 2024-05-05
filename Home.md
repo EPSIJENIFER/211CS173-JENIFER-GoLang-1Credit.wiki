@@ -49,8 +49,8 @@ Step 9:view the result using localhost:8080/name
 ![image](https://github.com/EPSIJENIFER/211CS173-JENIFER-GoLang-1Credit/assets/115576011/028a77fc-3aa5-4c6a-8ae7-6f5981b21e00)
 Step 10: Using Postman using the "get" command.
 ![image](https://github.com/EPSIJENIFER/211CS173-JENIFER-GoLang-1Credit/assets/115576011/ef68f7e6-44d3-4c75-ab66-d275e0f05f51)
-Step 11:check docker version
-Step 12:Creating images,and executing some commands
+Step 11:check docker version1. 
+Step 12:Creating images,and executing some commands.
 ![image](https://github.com/EPSIJENIFER/211CS173-JENIFER-GoLang-1Credit/assets/115576011/0233f60d-84d7-462d-b867-9d3eeb7adf41)
 
 
