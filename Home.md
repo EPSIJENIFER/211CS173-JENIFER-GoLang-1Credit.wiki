@@ -52,6 +52,15 @@ Step 10: Using Postman using the "get" command.
 Step 11:check docker version1. 
 Step 12:Creating images,and executing some commands.
 ![image](https://github.com/EPSIJENIFER/211CS173-JENIFER-GoLang-1Credit/assets/115576011/0233f60d-84d7-462d-b867-9d3eeb7adf41)
+Step 13:Crete docker file
+![image](https://github.com/EPSIJENIFER/211CS173-JENIFER-GoLang-1Credit/assets/115576011/6f674726-0a53-49eb-9344-1d706d502677)
+Step 14:docker build . -t jeniferepsi/7376211cs173
+![image](https://github.com/EPSIJENIFER/211CS173-JENIFER-GoLang-1Credit/assets/115576011/e2205567-10b7-49dd-8a7c-89d32c0dce4e)
+![image](https://github.com/EPSIJENIFER/211CS173-JENIFER-GoLang-1Credit/assets/115576011/ba771acb-3f1b-44a5-aed6-484253e8252d)
+
+
+
+
 
 
 
